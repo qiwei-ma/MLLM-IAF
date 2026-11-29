@@ -1,0 +1,14 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+project.private.config.json
+.DS_Store
+
+# Local student submissions and study data
+/data/private/
+/data/raw/
+/uploads/

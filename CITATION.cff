@@ -1,0 +1,34 @@
+cff-version: "1.2.0"
+message: "If you refer to MLLM-IAF in your work, please cite the associated paper."
+title: "MLLM-IAF for Handwritten EFL Writing"
+authors:
+  - family-names: Zhang
+    given-names: Jun
+  - family-names: Ma
+    given-names: Qiwei
+  - family-names: Zhang
+    given-names: Yu
+  - family-names: Zhu
+    given-names: Liying
+  - family-names: Cao
+    given-names: Xiaoming
+repository-code: "https://github.com/qiwei-ma/MLLM-IAF"
+preferred-citation:
+  type: article
+  title: "From textual lists to in-situ annotations: Empowering junior high school EFL writing with multimodal large language models"
+  authors:
+    - family-names: Zhang
+      given-names: Jun
+    - family-names: Ma
+      given-names: Qiwei
+    - family-names: Zhang
+      given-names: Yu
+    - family-names: Zhu
+      given-names: Liying
+    - family-names: Cao
+      given-names: Xiaoming
+  journal: "Assessing Writing"
+  year: 2027
+  volume: 71
+  notes: "Article 101146."
+  doi: "10.1016/j.asw.2026.101146"
