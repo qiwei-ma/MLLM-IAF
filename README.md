@@ -16,17 +16,6 @@ The repository currently provides the paper link, citation, and system documenta
 
 *Figure 1. Architecture of the MLLM-IAF system.*
 
-```mermaid
-flowchart TD
-    A[Student uploads a handwritten essay] --> B[Handwriting OCR]
-    B --> C[Mask crossed-out text]
-    C --> D[GLM-4V scores the essay and drafts feedback]
-    D --> E[Teacher reviews the score and feedback]
-    B -->|Text locations| F[OpenCV places annotations on the original page]
-    E -->|Reviewed feedback| F
-    F --> G[Student reads the annotations and revises the essay]
-```
-
 ### Scoring and feedback
 
 Students submit photos of handwritten essays through the Mini Program. The system masks detected crossings-out before sending the essay image to GLM-4V. The model applies a teacher-provided rubric and returns a holistic score from 0 to 15 along with structured JSON feedback. It identifies specific passages, explains errors, suggests revisions, and highlights effective writing.
