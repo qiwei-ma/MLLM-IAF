@@ -12,6 +12,10 @@ The repository currently provides the paper link, citation, and system documenta
 
 ## System architecture
 
+[![Figure 1. Architecture of the MLLM-IAF system](./assets/paper/figure-1-system-architecture.webp)](https://qiwei-ma.github.io/images/mllm-iaf-system.png)
+
+*Figure 1. Architecture of the MLLM-IAF system.*
+
 ```mermaid
 flowchart TD
     A[Student uploads a handwritten essay] --> B[Handwriting OCR]
@@ -22,8 +26,6 @@ flowchart TD
     E -->|Reviewed feedback| F
     F --> G[Student reads the annotations and revises the essay]
 ```
-
-[View Figure 1 from the paper](https://github.com/qiwei-ma/qiwei-ma.github.io/blob/main/images/mllm-iaf-system.webp).
 
 ### Scoring and feedback
 
