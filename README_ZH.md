@@ -8,13 +8,15 @@ MLLM-IAF 是一个面向手写英语作文的微信小程序。系统结合多�
 Jun Zhang、Qiwei Ma、Yu Zhang、Liying Zhu、Xiaoming Cao<br>
 *Assessing Writing*，第 71 卷（2027），文章编号 101146。
 
-当前仓库提供论文信息和系统说明，源代码后续补充。
+当前仓库提供论文信息和系统说明，完整系统的源代码后续补充。
 
 ## 系统流程
 
 1. **提交作文。** 学生在小程序上传手写英语作文照片。系统识别并遮盖涂改区域，再将处理后的作文图像交给 GLM-4V。
 2. **评分与反馈。** 模型依据教师提供的量规，给出 0–15 分的整体评分和结构化反馈，包括错误片段、解释、修改建议及值得肯定的表达。
 3. **教师审阅与原位批注。** 教师可以调整分数、编辑反馈。系统用手写 OCR 获得文字坐标，并用 Python/OpenCV 将相应反馈标注在作文原图上，供学生修改下一稿。
+
+相关的 Python/OpenCV 批注工具使用 OCR 和文本匹配定位手写内容，并在作文原图上标出错误和亮点。[Handwritten Essay Annotator](https://github.com/qiwei-ma/handwritten-essay-annotator)
 
 论文中的实现以微信小程序为前端，后端使用 Java、Spring MVC 和 MyBatis，数据库使用 MySQL。[查看论文图 1 的系统架构](https://github.com/qiwei-ma/qiwei-ma.github.io/blob/main/images/mllm-iaf-system.webp)。
 

@@ -8,7 +8,7 @@ MLLM-IAF (MLLM-based Intelligent Annotation & Feedback) is a WeChat Mini Program
 Jun Zhang, Qiwei Ma, Yu Zhang, Liying Zhu, and Xiaoming Cao<br>
 *Assessing Writing*, 71 (2027), article 101146.
 
-The repository currently provides the paper link, citation, and system documentation. Source code is forthcoming.
+The repository currently provides the paper link, citation, and system documentation. The full system source code is forthcoming.
 
 ## System architecture
 
@@ -32,6 +32,8 @@ Students submit photos of handwritten essays through the Mini Program. The syste
 ### Teacher review and annotation
 
 Teachers can adjust scores and edit feedback. Handwriting OCR locates text on the page, and Python/OpenCV uses those coordinates to overlay feedback on the original essay. Students can consult the annotated image and the accompanying suggestions as they revise their drafts.
+
+The companion Python/OpenCV tool uses OCR and text matching to locate passages and mark errors and highlights on the essay image. [Handwritten Essay Annotator](https://github.com/qiwei-ma/handwritten-essay-annotator)
 
 The study implementation used a WeChat Mini Program frontend, a Java backend with Spring MVC and MyBatis, and a MySQL database. [Implementation details in Section 3.1](https://www.sciencedirect.com/science/article/pii/S1075293526001340).
 
